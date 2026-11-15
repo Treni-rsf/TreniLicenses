@@ -1,20 +1,23 @@
 # Treni — Licenses & Attributions
 
-Derivative metro map artwork republished under the same share-alike licenses
-as the originals it's based on.
+Derivative metro map artwork and transit data republished under the same
+share-alike licenses as the originals they're based on.
 
 Treni is an independent app and is not affiliated with, endorsed by, or
 sponsored by any metro operator or transit authority.
 
 ## License
 
-Unless noted otherwise, the artwork in this repository is licensed under
-**Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**.
-See [`LICENSE`](LICENSE).
+The artwork in [`Maps/`](Maps) is licensed under **Creative Commons
+Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**. See [`LICENSE`](LICENSE).
 
-Each file also carries its own credit, license and modification notice in its
-RDF `<metadata>` block, so the attribution travels with the artwork if it is
-ever separated from this repository.
+The transit data in [`Data/`](Data) is licensed under the **Open Database
+License (ODbL) 1.0**. See [`LICENSE-ODbL`](LICENSE-ODbL).
+
+Each map file also carries its own credit, license and modification notice in
+its RDF `<metadata>` block, and each data file opens with its credit and
+license, so the attribution travels with the work if it is ever separated
+from this repository.
 
 ## Maps
 
@@ -55,3 +58,15 @@ ever separated from this repository.
   markers grouped under a Stations layer.
 * Prior modifications: Arbalete is named as the author, and the file has also been revised by
   Arrow303, Zio27 and Emanuele Lorenzo Corti. The file history at the link above names everyone.
+
+## Data
+
+### Barcelona
+
+**File:** [`Data/Barcelona/Barcelona_transit.json`](Data/Barcelona/Barcelona_transit.json)
+* Derived from: OpenStreetMap — © OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+* Original license: Open Database License (ODbL) 1.0. See [`LICENSE-ODbL`](LICENSE-ODbL)
+* This derivative database: ODbL 1.0
+* Data timestamp: 2026-11-14T00:44:48Z
+* Modifications: metro and tram stops grouped into stations, interchanges and transfers; some
+  stations separated, joined or renamed; our own ids added.
