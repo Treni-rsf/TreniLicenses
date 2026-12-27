@@ -1,0 +1,2832 @@
+{
+ "attribution": "© OpenStreetMap contributors",
+ "license": "Open Database License (ODbL) 1.0",
+ "licenseURL": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "dataTimestamp": "2026-11-14T00:44:48Z",
+ "stations": [
+  {
+   "id": "par_bcn_1",
+   "name": "Hospital de Bellvitge",
+   "lat": 41.344632,
+   "lon": 2.1072217
+  },
+  {
+   "id": "par_bcn_2",
+   "name": "Bellvitge",
+   "lat": 41.3509717,
+   "lon": 2.110954
+  },
+  {
+   "id": "par_bcn_3",
+   "name": "Avinguda Carrilet",
+   "lat": 41.3589183,
+   "lon": 2.1025034
+  },
+  {
+   "id": "par_bcn_4",
+   "name": "Rambla Just Oliveras",
+   "lat": 41.3640225,
+   "lon": 2.0998355
+  },
+  {
+   "id": "par_bcn_5",
+   "name": "Can Serra",
+   "lat": 41.3676757,
+   "lon": 2.1027585
+  },
+  {
+   "id": "par_bcn_6",
+   "name": "Florida",
+   "lat": 41.3682996,
+   "lon": 2.1098325
+  },
+  {
+   "id": "par_bcn_7",
+   "name": "Torrassa",
+   "lat": 41.3683827,
+   "lon": 2.1166321
+  },
+  {
+   "id": "par_bcn_8",
+   "name": "Santa Eulàlia",
+   "lat": 41.3687704,
+   "lon": 2.1285796
+  },
+  {
+   "id": "par_bcn_9",
+   "name": "Mercat Nou",
+   "lat": 41.3734435,
+   "lon": 2.1339854
+  },
+  {
+   "id": "par_bcn_10",
+   "name": "Plaça de Sants",
+   "lat": 41.3753592,
+   "lon": 2.1382209
+  },
+  {
+   "id": "par_bcn_11",
+   "name": "Hostafrancs",
+   "lat": 41.3752298,
+   "lon": 2.143673
+  },
+  {
+   "id": "par_bcn_12",
+   "name": "Espanya",
+   "lat": 41.3755248,
+   "lon": 2.1494757
+  },
+  {
+   "id": "par_bcn_13",
+   "name": "Rocafort",
+   "lat": 41.3792043,
+   "lon": 2.1545602
+  },
+  {
+   "id": "par_bcn_14",
+   "name": "Urgell",
+   "lat": 41.3824781,
+   "lon": 2.1589124
+  },
+  {
+   "id": "par_bcn_15",
+   "name": "Universitat",
+   "lat": 41.3856859,
+   "lon": 2.1641092
+  },
+  {
+   "id": "par_bcn_16",
+   "name": "Catalunya",
+   "lat": 41.3875716,
+   "lon": 2.1695044
+  },
+  {
+   "id": "par_bcn_17",
+   "name": "Urquinaona",
+   "lat": 41.3895867,
+   "lon": 2.1746171
+  },
+  {
+   "id": "par_bcn_18",
+   "name": "Arc de Triomf",
+   "lat": 41.392103,
+   "lon": 2.1809408
+  },
+  {
+   "id": "par_bcn_19",
+   "name": "Marina",
+   "lat": 41.3949138,
+   "lon": 2.1862351
+  },
+  {
+   "id": "par_bcn_20",
+   "name": "Glòries",
+   "lat": 41.4022092,
+   "lon": 2.1875515
+  },
+  {
+   "id": "par_bcn_21",
+   "name": "Clot",
+   "lat": 41.4101828,
+   "lon": 2.1869549
+  },
+  {
+   "id": "par_bcn_22",
+   "name": "Navas",
+   "lat": 41.4160465,
+   "lon": 2.1869626
+  },
+  {
+   "id": "par_bcn_23",
+   "name": "La Sagrera",
+   "lat": 41.4226245,
+   "lon": 2.1870435
+  },
+  {
+   "id": "par_bcn_24",
+   "name": "Fabra i Puig",
+   "lat": 41.4297432,
+   "lon": 2.1836917
+  },
+  {
+   "id": "par_bcn_25",
+   "name": "Sant Andreu",
+   "lat": 41.4366258,
+   "lon": 2.1911739
+  },
+  {
+   "id": "par_bcn_26",
+   "name": "Torras i Bages",
+   "lat": 41.4431287,
+   "lon": 2.1908045
+  },
+  {
+   "id": "par_bcn_27",
+   "name": "Trinitat Vella",
+   "lat": 41.448698,
+   "lon": 2.1936947
+  },
+  {
+   "id": "par_bcn_28",
+   "name": "Baró de Viver",
+   "lat": 41.4499297,
+   "lon": 2.1995232
+  },
+  {
+   "id": "par_bcn_29",
+   "name": "Santa Coloma",
+   "lat": 41.4510484,
+   "lon": 2.2079378
+  },
+  {
+   "id": "par_bcn_30",
+   "name": "Fondo",
+   "lat": 41.4515657,
+   "lon": 2.218398
+  },
+  {
+   "id": "par_bcn_31",
+   "name": "Paral·lel",
+   "lat": 41.3749769,
+   "lon": 2.1692538
+  },
+  {
+   "id": "par_bcn_32",
+   "name": "Sant Antoni",
+   "lat": 41.3797903,
+   "lon": 2.1632178
+  },
+  {
+   "id": "par_bcn_33",
+   "name": "Universitat",
+   "lat": 41.3847278,
+   "lon": 2.1638619
+  },
+  {
+   "id": "par_bcn_34",
+   "name": "Passeig de Gràcia",
+   "lat": 41.3895067,
+   "lon": 2.1681154
+  },
+  {
+   "id": "par_bcn_35",
+   "name": "Tetuan",
+   "lat": 41.3948928,
+   "lon": 2.1755043
+  },
+  {
+   "id": "par_bcn_36",
+   "name": "Monumental",
+   "lat": 41.400436,
+   "lon": 2.1797585
+  },
+  {
+   "id": "par_bcn_37",
+   "name": "Sagrada Família",
+   "lat": 41.4039894,
+   "lon": 2.1751243
+  },
+  {
+   "id": "par_bcn_38",
+   "name": "Encants",
+   "lat": 41.4070719,
+   "lon": 2.1825788
+  },
+  {
+   "id": "par_bcn_39",
+   "name": "Clot",
+   "lat": 41.4102552,
+   "lon": 2.1867249
+  },
+  {
+   "id": "par_bcn_40",
+   "name": "Bac de Roda",
+   "lat": 41.4148468,
+   "lon": 2.1951542
+  },
+  {
+   "id": "par_bcn_41",
+   "name": "Sant Martí",
+   "lat": 41.4190264,
+   "lon": 2.200775
+  },
+  {
+   "id": "par_bcn_42",
+   "name": "La Pau",
+   "lat": 41.4239426,
+   "lon": 2.2056834
+  },
+  {
+   "id": "par_bcn_43",
+   "name": "Verneda",
+   "lat": 41.42987,
+   "lon": 2.2098147
+  },
+  {
+   "id": "par_bcn_44",
+   "name": "Artigues Sant Adrià",
+   "lat": 41.4336995,
+   "lon": 2.2175839
+  },
+  {
+   "id": "par_bcn_45",
+   "name": "Sant Roc",
+   "lat": 41.4352869,
+   "lon": 2.227845
+  },
+  {
+   "id": "par_bcn_46",
+   "name": "Gorg",
+   "lat": 41.4404459,
+   "lon": 2.2337626
+  },
+  {
+   "id": "par_bcn_47",
+   "name": "Pep Ventura",
+   "lat": 41.4439128,
+   "lon": 2.2380444
+  },
+  {
+   "id": "par_bcn_48",
+   "name": "Badalona Pompeu Fabra",
+   "lat": 41.4489387,
+   "lon": 2.2442499
+  },
+  {
+   "id": "par_bcn_49",
+   "name": "Zona Universitària",
+   "lat": 41.3841518,
+   "lon": 2.1113913
+  },
+  {
+   "id": "par_bcn_50",
+   "name": "Palau Reial",
+   "lat": 41.3857929,
+   "lon": 2.1178611
+  },
+  {
+   "id": "par_bcn_51",
+   "name": "Maria Cristina",
+   "lat": 41.3879205,
+   "lon": 2.1262318
+  },
+  {
+   "id": "par_bcn_52",
+   "name": "Les Corts",
+   "lat": 41.3841392,
+   "lon": 2.1308387
+  },
+  {
+   "id": "par_bcn_53",
+   "name": "Plaça del Centre",
+   "lat": 41.3819231,
+   "lon": 2.1359048
+  },
+  {
+   "id": "par_bcn_54",
+   "name": "Sants Estació",
+   "lat": 41.3814306,
+   "lon": 2.1411663
+  },
+  {
+   "id": "par_bcn_55",
+   "name": "Tarragona",
+   "lat": 41.3784645,
+   "lon": 2.1453145
+  },
+  {
+   "id": "par_bcn_56",
+   "name": "Espanya",
+   "lat": 41.3749934,
+   "lon": 2.151522
+  },
+  {
+   "id": "par_bcn_57",
+   "name": "Poble-sec",
+   "lat": 41.3749709,
+   "lon": 2.160581
+  },
+  {
+   "id": "par_bcn_58",
+   "name": "Paral·lel",
+   "lat": 41.3748697,
+   "lon": 2.1692493
+  },
+  {
+   "id": "par_bcn_59",
+   "name": "Drassanes",
+   "lat": 41.3766656,
+   "lon": 2.1757948
+  },
+  {
+   "id": "par_bcn_60",
+   "name": "Liceu",
+   "lat": 41.3814032,
+   "lon": 2.1730874
+  },
+  {
+   "id": "par_bcn_61",
+   "name": "Catalunya",
+   "lat": 41.3869278,
+   "lon": 2.1700914
+  },
+  {
+   "id": "par_bcn_62",
+   "name": "Passeig de Gràcia",
+   "lat": 41.3916049,
+   "lon": 2.1653709
+  },
+  {
+   "id": "par_bcn_63",
+   "name": "Diagonal",
+   "lat": 41.3959655,
+   "lon": 2.1599778
+  },
+  {
+   "id": "par_bcn_64",
+   "name": "Fontana",
+   "lat": 41.4020532,
+   "lon": 2.1530109
+  },
+  {
+   "id": "par_bcn_65",
+   "name": "Lesseps",
+   "lat": 41.4061866,
+   "lon": 2.1500277
+  },
+  {
+   "id": "par_bcn_66",
+   "name": "Vallcarca",
+   "lat": 41.411927,
+   "lon": 2.144507
+  },
+  {
+   "id": "par_bcn_67",
+   "name": "Penitents",
+   "lat": 41.4178915,
+   "lon": 2.1410504
+  },
+  {
+   "id": "par_bcn_68",
+   "name": "Vall d'Hebron",
+   "lat": 41.4247903,
+   "lon": 2.1423602
+  },
+  {
+   "id": "par_bcn_69",
+   "name": "Montbau",
+   "lat": 41.430589,
+   "lon": 2.145064
+  },
+  {
+   "id": "par_bcn_70",
+   "name": "Mundet",
+   "lat": 41.435556,
+   "lon": 2.1484599
+  },
+  {
+   "id": "par_bcn_71",
+   "name": "Valldaura",
+   "lat": 41.4379957,
+   "lon": 2.1569711
+  },
+  {
+   "id": "par_bcn_72",
+   "name": "Canyelles",
+   "lat": 41.4417043,
+   "lon": 2.1663983
+  },
+  {
+   "id": "par_bcn_73",
+   "name": "Roquetes",
+   "lat": 41.4472929,
+   "lon": 2.1758397
+  },
+  {
+   "id": "par_bcn_74",
+   "name": "Trinitat Nova",
+   "lat": 41.4493203,
+   "lon": 2.1845021
+  },
+  {
+   "id": "par_bcn_75",
+   "name": "Trinitat Nova",
+   "lat": 41.4491591,
+   "lon": 2.1824661
+  },
+  {
+   "id": "par_bcn_76",
+   "name": "Via Júlia",
+   "lat": 41.4437703,
+   "lon": 2.1785329
+  },
+  {
+   "id": "par_bcn_77",
+   "name": "Llucmajor",
+   "lat": 41.4370176,
+   "lon": 2.1733425
+  },
+  {
+   "id": "par_bcn_78",
+   "name": "Maragall",
+   "lat": 41.4230911,
+   "lon": 2.1773673
+  },
+  {
+   "id": "par_bcn_79",
+   "name": "Guinardó Hospital de Sant Pau",
+   "lat": 41.4160989,
+   "lon": 2.1740484
+  },
+  {
+   "id": "par_bcn_80",
+   "name": "Alfons X",
+   "lat": 41.4121246,
+   "lon": 2.1654999
+  },
+  {
+   "id": "par_bcn_81",
+   "name": "Joanic",
+   "lat": 41.4063608,
+   "lon": 2.1631707
+  },
+  {
+   "id": "par_bcn_82",
+   "name": "Verdaguer",
+   "lat": 41.4004346,
+   "lon": 2.1679179
+  },
+  {
+   "id": "par_bcn_83",
+   "name": "Girona",
+   "lat": 41.3950328,
+   "lon": 2.1709238
+  },
+  {
+   "id": "par_bcn_84",
+   "name": "Passeig de Gràcia",
+   "lat": 41.3899486,
+   "lon": 2.1679219
+  },
+  {
+   "id": "par_bcn_85",
+   "name": "Urquinaona",
+   "lat": 41.3880381,
+   "lon": 2.1732975
+  },
+  {
+   "id": "par_bcn_86",
+   "name": "Jaume I",
+   "lat": 41.3840029,
+   "lon": 2.1786463
+  },
+  {
+   "id": "par_bcn_87",
+   "name": "Barceloneta",
+   "lat": 41.3820417,
+   "lon": 2.1854434
+  },
+  {
+   "id": "par_bcn_88",
+   "name": "Ciutadella Vila Olímpica",
+   "lat": 41.3866663,
+   "lon": 2.1929982
+  },
+  {
+   "id": "par_bcn_89",
+   "name": "Bogatell",
+   "lat": 41.3951757,
+   "lon": 2.1921294
+  },
+  {
+   "id": "par_bcn_90",
+   "name": "Llacuna",
+   "lat": 41.3993689,
+   "lon": 2.1976647
+  },
+  {
+   "id": "par_bcn_91",
+   "name": "Poblenou",
+   "lat": 41.4037049,
+   "lon": 2.2033841
+  },
+  {
+   "id": "par_bcn_92",
+   "name": "Selva de Mar",
+   "lat": 41.408044,
+   "lon": 2.2092038
+  },
+  {
+   "id": "par_bcn_93",
+   "name": "El Maresme Fòrum",
+   "lat": 41.4117642,
+   "lon": 2.2166942
+  },
+  {
+   "id": "par_bcn_94",
+   "name": "Besòs Mar",
+   "lat": 41.4150907,
+   "lon": 2.2161248
+  },
+  {
+   "id": "par_bcn_95",
+   "name": "Besòs",
+   "lat": 41.420455,
+   "lon": 2.2096695
+  },
+  {
+   "id": "par_bcn_96",
+   "name": "La Pau",
+   "lat": 41.4236223,
+   "lon": 2.2053049
+  },
+  {
+   "id": "par_bcn_97",
+   "name": "Cornellà Centre",
+   "lat": 41.3572814,
+   "lon": 2.0705826
+  },
+  {
+   "id": "par_bcn_98",
+   "name": "Gavarra",
+   "lat": 41.3579619,
+   "lon": 2.0792301
+  },
+  {
+   "id": "par_bcn_99",
+   "name": "Sant Ildefons",
+   "lat": 41.3633364,
+   "lon": 2.0843386
+  },
+  {
+   "id": "par_bcn_100",
+   "name": "Can Boixeres",
+   "lat": 41.3665471,
+   "lon": 2.0915002
+  },
+  {
+   "id": "par_bcn_101",
+   "name": "Can Vidalet",
+   "lat": 41.3717276,
+   "lon": 2.0997738
+  },
+  {
+   "id": "par_bcn_102",
+   "name": "Pubilla Cases",
+   "lat": 41.3737906,
+   "lon": 2.1070781
+  },
+  {
+   "id": "par_bcn_103",
+   "name": "Ernest Lluch",
+   "lat": 41.3758849,
+   "lon": 2.112036
+  },
+  {
+   "id": "par_bcn_104",
+   "name": "Collblanc",
+   "lat": 41.3757395,
+   "lon": 2.1188585
+  },
+  {
+   "id": "par_bcn_105",
+   "name": "Badal",
+   "lat": 41.3755675,
+   "lon": 2.1273397
+  },
+  {
+   "id": "par_bcn_106",
+   "name": "Plaça de Sants",
+   "lat": 41.375729,
+   "lon": 2.1352003
+  },
+  {
+   "id": "par_bcn_107",
+   "name": "Sants Estació",
+   "lat": 41.3799133,
+   "lon": 2.1403483
+  },
+  {
+   "id": "par_bcn_108",
+   "name": "Entença",
+   "lat": 41.3843406,
+   "lon": 2.1454725
+  },
+  {
+   "id": "par_bcn_109",
+   "name": "Hospital Clínic",
+   "lat": 41.388596,
+   "lon": 2.1510856
+  },
+  {
+   "id": "par_bcn_110",
+   "name": "Diagonal",
+   "lat": 41.3944556,
+   "lon": 2.1588781
+  },
+  {
+   "id": "par_bcn_111",
+   "name": "Verdaguer",
+   "lat": 41.3988152,
+   "lon": 2.1669308
+  },
+  {
+   "id": "par_bcn_112",
+   "name": "Sagrada Família",
+   "lat": 41.4040242,
+   "lon": 2.1738918
+  },
+  {
+   "id": "par_bcn_113",
+   "name": "Sant Pau Dos de Maig",
+   "lat": 41.4107022,
+   "lon": 2.1759697
+  },
+  {
+   "id": "par_bcn_114",
+   "name": "Camp de l'Arpa",
+   "lat": 41.4146801,
+   "lon": 2.1810057
+  },
+  {
+   "id": "par_bcn_115",
+   "name": "La Sagrera",
+   "lat": 41.4212771,
+   "lon": 2.1866174
+  },
+  {
+   "id": "par_bcn_116",
+   "name": "Congrés",
+   "lat": 41.4234346,
+   "lon": 2.1812799
+  },
+  {
+   "id": "par_bcn_117",
+   "name": "Maragall",
+   "lat": 41.4250295,
+   "lon": 2.1765509
+  },
+  {
+   "id": "par_bcn_118",
+   "name": "Virrei Amat",
+   "lat": 41.4296679,
+   "lon": 2.1749551
+  },
+  {
+   "id": "par_bcn_119",
+   "name": "Vilapicina",
+   "lat": 41.4304609,
+   "lon": 2.1681759
+  },
+  {
+   "id": "par_bcn_120",
+   "name": "Horta",
+   "lat": 41.4297295,
+   "lon": 2.1602555
+  },
+  {
+   "id": "par_bcn_121",
+   "name": "El Carmel",
+   "lat": 41.4244001,
+   "lon": 2.1550912
+  },
+  {
+   "id": "par_bcn_122",
+   "name": "El Coll La Teixonera",
+   "lat": 41.4216816,
+   "lon": 2.1493965
+  },
+  {
+   "id": "par_bcn_123",
+   "name": "Vall d'Hebron",
+   "lat": 41.425017,
+   "lon": 2.1425727
+  },
+  {
+   "id": "par_bcn_124",
+   "name": "Sarrià",
+   "lat": 41.3985129,
+   "lon": 2.1255863
+  },
+  {
+   "id": "par_bcn_125",
+   "name": "Les Tres Torres",
+   "lat": 41.3977451,
+   "lon": 2.1308599
+  },
+  {
+   "id": "par_bcn_126",
+   "name": "La Bonanova",
+   "lat": 41.3977612,
+   "lon": 2.1361556
+  },
+  {
+   "id": "par_bcn_127",
+   "name": "Muntaner",
+   "lat": 41.398649,
+   "lon": 2.1428285
+  },
+  {
+   "id": "par_bcn_128",
+   "name": "Sant Gervasi",
+   "lat": 41.4010463,
+   "lon": 2.1471173
+  },
+  {
+   "id": "par_bcn_129",
+   "name": "Gràcia",
+   "lat": 41.3992091,
+   "lon": 2.1524876
+  },
+  {
+   "id": "par_bcn_130",
+   "name": "Provença",
+   "lat": 41.392865,
+   "lon": 2.1579644
+  },
+  {
+   "id": "par_bcn_131",
+   "name": "Catalunya",
+   "lat": 41.3857427,
+   "lon": 2.1683819
+  },
+  {
+   "id": "par_bcn_132",
+   "name": "Avinguda Tibidabo",
+   "lat": 41.4093962,
+   "lon": 2.1372972
+  },
+  {
+   "id": "par_bcn_133",
+   "name": "El Putxet",
+   "lat": 41.4058005,
+   "lon": 2.139121
+  },
+  {
+   "id": "par_bcn_134",
+   "name": "Pàdua",
+   "lat": 41.4032843,
+   "lon": 2.1430466
+  },
+  {
+   "id": "par_bcn_135",
+   "name": "Plaça Molina",
+   "lat": 41.4013198,
+   "lon": 2.1474244
+  },
+  {
+   "id": "par_bcn_136",
+   "name": "Gràcia",
+   "lat": 41.3991736,
+   "lon": 2.1524262
+  },
+  {
+   "id": "par_bcn_137",
+   "name": "Provença",
+   "lat": 41.392865,
+   "lon": 2.1579644
+  },
+  {
+   "id": "par_bcn_138",
+   "name": "Catalunya",
+   "lat": 41.3859261,
+   "lon": 2.1684061
+  },
+  {
+   "id": "par_bcn_139",
+   "name": "Molí Nou Ciutat Cooperativa",
+   "lat": 41.3575096,
+   "lon": 2.0352227
+  },
+  {
+   "id": "par_bcn_140",
+   "name": "Sant Boi",
+   "lat": 41.3484145,
+   "lon": 2.0430676
+  },
+  {
+   "id": "par_bcn_141",
+   "name": "Cornellà-Riera",
+   "lat": 41.3514554,
+   "lon": 2.0706552
+  },
+  {
+   "id": "par_bcn_142",
+   "name": "Almeda",
+   "lat": 41.3530212,
+   "lon": 2.0845168
+  },
+  {
+   "id": "par_bcn_143",
+   "name": "Avinguda Carrilet",
+   "lat": 41.3579109,
+   "lon": 2.1029168
+  },
+  {
+   "id": "par_bcn_144",
+   "name": "Sant Josep",
+   "lat": 41.3608295,
+   "lon": 2.1104105
+  },
+  {
+   "id": "par_bcn_145",
+   "name": "Gornal",
+   "lat": 41.3549783,
+   "lon": 2.1170934
+  },
+  {
+   "id": "par_bcn_146",
+   "name": "Europa Fira",
+   "lat": 41.3571939,
+   "lon": 2.1250972
+  },
+  {
+   "id": "par_bcn_147",
+   "name": "Ildefons Cerdà",
+   "lat": 41.3607714,
+   "lon": 2.1297925
+  },
+  {
+   "id": "par_bcn_148",
+   "name": "Magòria-La Campana",
+   "lat": 41.367484,
+   "lon": 2.1389432
+  },
+  {
+   "id": "par_bcn_149",
+   "name": "Espanya",
+   "lat": 41.3744634,
+   "lon": 2.1484354
+  },
+  {
+   "id": "par_bcn_150",
+   "name": "Can Zam",
+   "lat": 41.4576829,
+   "lon": 2.1985571
+  },
+  {
+   "id": "par_bcn_151",
+   "name": "Singuerlín",
+   "lat": 41.4593754,
+   "lon": 2.2054397
+  },
+  {
+   "id": "par_bcn_152",
+   "name": "Església Major",
+   "lat": 41.4547597,
+   "lon": 2.2123174
+  },
+  {
+   "id": "par_bcn_153",
+   "name": "Fondo",
+   "lat": 41.4517473,
+   "lon": 2.2186118
+  },
+  {
+   "id": "par_bcn_154",
+   "name": "Santa Rosa",
+   "lat": 41.446799,
+   "lon": 2.215745
+  },
+  {
+   "id": "par_bcn_155",
+   "name": "Can Peixauet",
+   "lat": 41.4445539,
+   "lon": 2.2103176
+  },
+  {
+   "id": "par_bcn_156",
+   "name": "Bon Pastor",
+   "lat": 41.4361564,
+   "lon": 2.2047953
+  },
+  {
+   "id": "par_bcn_157",
+   "name": "Onze de Setembre",
+   "lat": 41.4296994,
+   "lon": 2.1933991
+  },
+  {
+   "id": "par_bcn_158",
+   "name": "La Sagrera",
+   "lat": 41.4204101,
+   "lon": 2.186811
+  },
+  {
+   "id": "par_bcn_159",
+   "name": "Zona Universitària",
+   "lat": 41.383912,
+   "lon": 2.1114278
+  },
+  {
+   "id": "par_bcn_160",
+   "name": "Collblanc",
+   "lat": 41.3758075,
+   "lon": 2.1183733
+  },
+  {
+   "id": "par_bcn_161",
+   "name": "Torrassa",
+   "lat": 41.3680058,
+   "lon": 2.115581
+  },
+  {
+   "id": "par_bcn_162",
+   "name": "Can Tries - Gornal",
+   "lat": 41.3608396,
+   "lon": 2.1181346
+  },
+  {
+   "id": "par_bcn_163",
+   "name": "Europa Fira",
+   "lat": 41.357496,
+   "lon": 2.1259997
+  },
+  {
+   "id": "par_bcn_164",
+   "name": "Fira",
+   "lat": 41.3518438,
+   "lon": 2.1305591
+  },
+  {
+   "id": "par_bcn_165",
+   "name": "Parc Logístic",
+   "lat": 41.3418426,
+   "lon": 2.128031
+  },
+  {
+   "id": "par_bcn_166",
+   "name": "Mercabarna",
+   "lat": 41.3335424,
+   "lon": 2.1112432
+  },
+  {
+   "id": "par_bcn_167",
+   "name": "Les Moreres",
+   "lat": 41.3290207,
+   "lon": 2.1031683
+  },
+  {
+   "id": "par_bcn_168",
+   "name": "El Prat Estació",
+   "lat": 41.3316589,
+   "lon": 2.0901091
+  },
+  {
+   "id": "par_bcn_169",
+   "name": "Cèntric",
+   "lat": 41.3218331,
+   "lon": 2.0935486
+  },
+  {
+   "id": "par_bcn_170",
+   "name": "Parc Nou",
+   "lat": 41.316717,
+   "lon": 2.0874092
+  },
+  {
+   "id": "par_bcn_171",
+   "name": "Mas Blau",
+   "lat": 41.3112986,
+   "lon": 2.0734095
+  },
+  {
+   "id": "par_bcn_172",
+   "name": "Aeroport T2",
+   "lat": 41.3038431,
+   "lon": 2.0731115
+  },
+  {
+   "id": "par_bcn_173",
+   "name": "Aeroport T1",
+   "lat": 41.2881377,
+   "lon": 2.0709785
+  },
+  {
+   "id": "par_bcn_174",
+   "name": "La Sagrera",
+   "lat": 41.4204126,
+   "lon": 2.1868157
+  },
+  {
+   "id": "par_bcn_175",
+   "name": "Onze de Setembre",
+   "lat": 41.4297075,
+   "lon": 2.1934942
+  },
+  {
+   "id": "par_bcn_176",
+   "name": "Bon Pastor",
+   "lat": 41.4360724,
+   "lon": 2.2048156
+  },
+  {
+   "id": "par_bcn_177",
+   "name": "Llefià",
+   "lat": 41.4414613,
+   "lon": 2.2174177
+  },
+  {
+   "id": "par_bcn_178",
+   "name": "La Salut",
+   "lat": 41.4426997,
+   "lon": 2.2246657
+  },
+  {
+   "id": "par_bcn_179",
+   "name": "Gorg",
+   "lat": 41.4404467,
+   "lon": 2.2337216
+  },
+  {
+   "id": "par_bcn_180",
+   "name": "Collblanc",
+   "lat": 41.3758075,
+   "lon": 2.1183733
+  },
+  {
+   "id": "par_bcn_181",
+   "name": "Torrassa",
+   "lat": 41.3680058,
+   "lon": 2.115581
+  },
+  {
+   "id": "par_bcn_182",
+   "name": "Can Tries - Gornal",
+   "lat": 41.3608396,
+   "lon": 2.1181346
+  },
+  {
+   "id": "par_bcn_183",
+   "name": "Provençana",
+   "lat": 41.3613589,
+   "lon": 2.1242878
+  },
+  {
+   "id": "par_bcn_184",
+   "name": "Ciutat de la Justícia",
+   "lat": 41.3632502,
+   "lon": 2.1333257
+  },
+  {
+   "id": "par_bcn_185",
+   "name": "Foneria",
+   "lat": 41.3604808,
+   "lon": 2.1387117
+  },
+  {
+   "id": "par_bcn_186",
+   "name": "Foc",
+   "lat": 41.3558261,
+   "lon": 2.1421064
+  },
+  {
+   "id": "par_bcn_187",
+   "name": "Zona Franca",
+   "lat": 41.3430204,
+   "lon": 2.1449128
+  },
+  {
+   "id": "par_bcn_188",
+   "name": "Port Comercial la Factoria",
+   "lat": 41.3359748,
+   "lon": 2.1405821
+  },
+  {
+   "id": "par_bcn_189",
+   "name": "Ecoparc",
+   "lat": 41.3302085,
+   "lon": 2.1370177
+  },
+  {
+   "id": "par_bcn_190",
+   "name": "ZAL Riu Vell",
+   "lat": 41.3237667,
+   "lon": 2.1330519
+  },
+  {
+   "id": "par_bcn_191",
+   "name": "Can Cuiàs",
+   "lat": 41.4623308,
+   "lon": 2.1730902
+  },
+  {
+   "id": "par_bcn_192",
+   "name": "Ciutat Meridiana",
+   "lat": 41.4608134,
+   "lon": 2.1746409
+  },
+  {
+   "id": "par_bcn_193",
+   "name": "Torre Baró Vallbona",
+   "lat": 41.4591981,
+   "lon": 2.1799472
+  },
+  {
+   "id": "par_bcn_194",
+   "name": "Casa de l'Aigua",
+   "lat": 41.4511202,
+   "lon": 2.1847194
+  },
+  {
+   "id": "par_bcn_195",
+   "name": "Trinitat Nova",
+   "lat": 41.4492048,
+   "lon": 2.1823799
+  },
+  {
+   "id": "par_bcn_196",
+   "name": "Reina Elisenda",
+   "lat": 41.3987666,
+   "lon": 2.1190607
+  },
+  {
+   "id": "par_bcn_197",
+   "name": "Sarrià",
+   "lat": 41.3984719,
+   "lon": 2.1255406
+  },
+  {
+   "id": "par_bcn_198",
+   "name": "Francesc Macià",
+   "lat": 41.3922404,
+   "lon": 2.143184
+  },
+  {
+   "id": "par_bcn_199",
+   "name": "L'Illa",
+   "lat": 41.3905232,
+   "lon": 2.136522
+  },
+  {
+   "id": "par_bcn_200",
+   "name": "Numància",
+   "lat": 41.3893636,
+   "lon": 2.1319611
+  },
+  {
+   "id": "par_bcn_201",
+   "name": "Maria Cristina",
+   "lat": 41.3879818,
+   "lon": 2.1264998
+  },
+  {
+   "id": "par_bcn_202",
+   "name": "Pius XII",
+   "lat": 41.3867337,
+   "lon": 2.1216038
+  },
+  {
+   "id": "par_bcn_203",
+   "name": "Palau Reial",
+   "lat": 41.3859396,
+   "lon": 2.1184588
+  },
+  {
+   "id": "par_bcn_204",
+   "name": "Zona Universitària",
+   "lat": 41.3842627,
+   "lon": 2.1144128
+  },
+  {
+   "id": "par_bcn_205",
+   "name": "Avinguda de Xile",
+   "lat": 41.3807557,
+   "lon": 2.1147979
+  },
+  {
+   "id": "par_bcn_206",
+   "name": "Ernest Lluch",
+   "lat": 41.3766921,
+   "lon": 2.110775
+  },
+  {
+   "id": "par_bcn_207",
+   "name": "Can Rigal",
+   "lat": 41.3760954,
+   "lon": 2.1059379
+  },
+  {
+   "id": "par_bcn_208",
+   "name": "Ca n'Oliveres",
+   "lat": 41.3766231,
+   "lon": 2.0984216
+  },
+  {
+   "id": "par_bcn_209",
+   "name": "Can Clota",
+   "lat": 41.376968,
+   "lon": 2.0935314
+  },
+  {
+   "id": "par_bcn_210",
+   "name": "Pont d'Esplugues",
+   "lat": 41.3768565,
+   "lon": 2.0886106
+  },
+  {
+   "id": "par_bcn_211",
+   "name": "La Sardana",
+   "lat": 41.3727926,
+   "lon": 2.0839757
+  },
+  {
+   "id": "par_bcn_212",
+   "name": "Montesa",
+   "lat": 41.3696649,
+   "lon": 2.0809079
+  },
+  {
+   "id": "par_bcn_213",
+   "name": "El Pedró",
+   "lat": 41.3653376,
+   "lon": 2.0766592
+  },
+  {
+   "id": "par_bcn_214",
+   "name": "Ignasi Iglésias",
+   "lat": 41.3612568,
+   "lon": 2.0726587
+  },
+  {
+   "id": "par_bcn_215",
+   "name": "Cornellà Centre",
+   "lat": 41.3576948,
+   "lon": 2.0701757
+  },
+  {
+   "id": "par_bcn_216",
+   "name": "Les Aigües",
+   "lat": 41.3566695,
+   "lon": 2.0660938
+  },
+  {
+   "id": "par_bcn_217",
+   "name": "Fontsanta Fatjó",
+   "lat": 41.3603346,
+   "lon": 2.0622407
+  },
+  {
+   "id": "par_bcn_218",
+   "name": "Bon Viatge",
+   "lat": 41.3647014,
+   "lon": 2.0589055
+  },
+  {
+   "id": "par_bcn_219",
+   "name": "Francesc Macià",
+   "lat": 41.3922404,
+   "lon": 2.143184
+  },
+  {
+   "id": "par_bcn_220",
+   "name": "L'Illa",
+   "lat": 41.3905232,
+   "lon": 2.136522
+  },
+  {
+   "id": "par_bcn_221",
+   "name": "Numància",
+   "lat": 41.3893636,
+   "lon": 2.1319611
+  },
+  {
+   "id": "par_bcn_222",
+   "name": "Maria Cristina",
+   "lat": 41.3879818,
+   "lon": 2.1264998
+  },
+  {
+   "id": "par_bcn_223",
+   "name": "Pius XII",
+   "lat": 41.3867337,
+   "lon": 2.1216038
+  },
+  {
+   "id": "par_bcn_224",
+   "name": "Palau Reial",
+   "lat": 41.3859396,
+   "lon": 2.1184588
+  },
+  {
+   "id": "par_bcn_225",
+   "name": "Zona Universitària",
+   "lat": 41.3842627,
+   "lon": 2.1144128
+  },
+  {
+   "id": "par_bcn_226",
+   "name": "Avinguda de Xile",
+   "lat": 41.3807557,
+   "lon": 2.1147979
+  },
+  {
+   "id": "par_bcn_227",
+   "name": "Ernest Lluch",
+   "lat": 41.3766921,
+   "lon": 2.110775
+  },
+  {
+   "id": "par_bcn_228",
+   "name": "Can Rigal",
+   "lat": 41.3760954,
+   "lon": 2.1059379
+  },
+  {
+   "id": "par_bcn_229",
+   "name": "Ca n'Oliveres",
+   "lat": 41.3766231,
+   "lon": 2.0984216
+  },
+  {
+   "id": "par_bcn_230",
+   "name": "Can Clota",
+   "lat": 41.376968,
+   "lon": 2.0935314
+  },
+  {
+   "id": "par_bcn_231",
+   "name": "Pont d'Esplugues",
+   "lat": 41.3768565,
+   "lon": 2.0886106
+  },
+  {
+   "id": "par_bcn_232",
+   "name": "La Sardana",
+   "lat": 41.3727926,
+   "lon": 2.0839757
+  },
+  {
+   "id": "par_bcn_233",
+   "name": "Montesa",
+   "lat": 41.3696649,
+   "lon": 2.0809079
+  },
+  {
+   "id": "par_bcn_234",
+   "name": "El Pedró",
+   "lat": 41.3653376,
+   "lon": 2.0766592
+  },
+  {
+   "id": "par_bcn_235",
+   "name": "Ignasi Iglésias",
+   "lat": 41.3612568,
+   "lon": 2.0726587
+  },
+  {
+   "id": "par_bcn_236",
+   "name": "Cornellà Centre",
+   "lat": 41.3576948,
+   "lon": 2.0701757
+  },
+  {
+   "id": "par_bcn_237",
+   "name": "Les Aigües",
+   "lat": 41.3566695,
+   "lon": 2.0660938
+  },
+  {
+   "id": "par_bcn_238",
+   "name": "Fontsanta Fatjó",
+   "lat": 41.3603346,
+   "lon": 2.0622407
+  },
+  {
+   "id": "par_bcn_239",
+   "name": "Bon Viatge",
+   "lat": 41.3647014,
+   "lon": 2.0589055
+  },
+  {
+   "id": "par_bcn_240",
+   "name": "La Fontsanta",
+   "lat": 41.3677709,
+   "lon": 2.0629635
+  },
+  {
+   "id": "par_bcn_241",
+   "name": "Centre Miquel Martí i Pol",
+   "lat": 41.368623,
+   "lon": 2.0711993
+  },
+  {
+   "id": "par_bcn_242",
+   "name": "Llevant - Les Planes",
+   "lat": 41.371019,
+   "lon": 2.0761856
+  },
+  {
+   "id": "par_bcn_243",
+   "name": "Francesc Macià",
+   "lat": 41.3922404,
+   "lon": 2.143184
+  },
+  {
+   "id": "par_bcn_244",
+   "name": "L'Illa",
+   "lat": 41.3905232,
+   "lon": 2.136522
+  },
+  {
+   "id": "par_bcn_245",
+   "name": "Numància",
+   "lat": 41.3893636,
+   "lon": 2.1319611
+  },
+  {
+   "id": "par_bcn_246",
+   "name": "Maria Cristina",
+   "lat": 41.3879818,
+   "lon": 2.1264998
+  },
+  {
+   "id": "par_bcn_247",
+   "name": "Pius XII",
+   "lat": 41.3867337,
+   "lon": 2.1216038
+  },
+  {
+   "id": "par_bcn_248",
+   "name": "Palau Reial",
+   "lat": 41.3859396,
+   "lon": 2.1184588
+  },
+  {
+   "id": "par_bcn_249",
+   "name": "Zona Universitària",
+   "lat": 41.3842627,
+   "lon": 2.1144128
+  },
+  {
+   "id": "par_bcn_250",
+   "name": "Avinguda de Xile",
+   "lat": 41.3807557,
+   "lon": 2.1147979
+  },
+  {
+   "id": "par_bcn_251",
+   "name": "Ernest Lluch",
+   "lat": 41.3766921,
+   "lon": 2.110775
+  },
+  {
+   "id": "par_bcn_252",
+   "name": "Can Rigal",
+   "lat": 41.3760954,
+   "lon": 2.1059379
+  },
+  {
+   "id": "par_bcn_253",
+   "name": "Ca n'Oliveres",
+   "lat": 41.3766231,
+   "lon": 2.0984216
+  },
+  {
+   "id": "par_bcn_254",
+   "name": "Can Clota",
+   "lat": 41.376968,
+   "lon": 2.0935314
+  },
+  {
+   "id": "par_bcn_255",
+   "name": "Pont d'Esplugues",
+   "lat": 41.3768565,
+   "lon": 2.0886106
+  },
+  {
+   "id": "par_bcn_256",
+   "name": "La Sardana",
+   "lat": 41.3727926,
+   "lon": 2.0839757
+  },
+  {
+   "id": "par_bcn_257",
+   "name": "Montesa",
+   "lat": 41.3696649,
+   "lon": 2.0809079
+  },
+  {
+   "id": "par_bcn_258",
+   "name": "Hospital Sant Joan Despí TV3",
+   "lat": 41.3723944,
+   "lon": 2.0757123
+  },
+  {
+   "id": "par_bcn_259",
+   "name": "Rambla de Sant Just",
+   "lat": 41.3788568,
+   "lon": 2.0750473
+  },
+  {
+   "id": "par_bcn_260",
+   "name": "Walden",
+   "lat": 41.379745,
+   "lon": 2.0669013
+  },
+  {
+   "id": "par_bcn_261",
+   "name": "Torreblanca",
+   "lat": 41.3797844,
+   "lon": 2.060806
+  },
+  {
+   "id": "par_bcn_262",
+   "name": "Sant Feliu Consell Comarcal",
+   "lat": 41.3793694,
+   "lon": 2.0533461
+  },
+  {
+   "id": "par_bcn_263",
+   "name": "Verdaguer",
+   "lat": 41.3984763,
+   "lon": 2.1674639
+  },
+  {
+   "id": "par_bcn_264",
+   "name": "Sicília",
+   "lat": 41.4001598,
+   "lon": 2.1741732
+  },
+  {
+   "id": "par_bcn_265",
+   "name": "Monumental",
+   "lat": 41.4018583,
+   "lon": 2.1811543
+  },
+  {
+   "id": "par_bcn_266",
+   "name": "Glòries",
+   "lat": 41.4026216,
+   "lon": 2.1873791
+  },
+  {
+   "id": "par_bcn_267",
+   "name": "Ca l'Aranyó",
+   "lat": 41.404363,
+   "lon": 2.191515
+  },
+  {
+   "id": "par_bcn_268",
+   "name": "Pere IV",
+   "lat": 41.4060605,
+   "lon": 2.1982421
+  },
+  {
+   "id": "par_bcn_269",
+   "name": "Fluvià",
+   "lat": 41.4077339,
+   "lon": 2.2049435
+  },
+  {
+   "id": "par_bcn_270",
+   "name": "Selva de Mar",
+   "lat": 41.4091122,
+   "lon": 2.2104564
+  },
+  {
+   "id": "par_bcn_271",
+   "name": "El Maresme",
+   "lat": 41.4104628,
+   "lon": 2.2156503
+  },
+  {
+   "id": "par_bcn_272",
+   "name": "Fòrum",
+   "lat": 41.4118206,
+   "lon": 2.2198859
+  },
+  {
+   "id": "par_bcn_273",
+   "name": "Campus Diagonal-Besòs",
+   "lat": 41.4152344,
+   "lon": 2.2229671
+  },
+  {
+   "id": "par_bcn_274",
+   "name": "Port Fòrum",
+   "lat": 41.4188705,
+   "lon": 2.226179
+  },
+  {
+   "id": "par_bcn_275",
+   "name": "Estació de Sant Adrià",
+   "lat": 41.4239413,
+   "lon": 2.2305837
+  },
+  {
+   "id": "par_bcn_276",
+   "name": "Ciutadella Vila Olímpica",
+   "lat": 41.3876379,
+   "lon": 2.191917
+  },
+  {
+   "id": "par_bcn_277",
+   "name": "Wellington UPF",
+   "lat": 41.3901589,
+   "lon": 2.1885831
+  },
+  {
+   "id": "par_bcn_278",
+   "name": "Marina",
+   "lat": 41.3940631,
+   "lon": 2.186935
+  },
+  {
+   "id": "par_bcn_279",
+   "name": "Auditori Teatre Nacional",
+   "lat": 41.3975471,
+   "lon": 2.1869019
+  },
+  {
+   "id": "par_bcn_280",
+   "name": "Glòries",
+   "lat": 41.4025778,
+   "lon": 2.1874369
+  },
+  {
+   "id": "par_bcn_281",
+   "name": "Can Jaumandreu",
+   "lat": 41.4080857,
+   "lon": 2.1936474
+  },
+  {
+   "id": "par_bcn_282",
+   "name": "Espronceda",
+   "lat": 41.4113468,
+   "lon": 2.19793
+  },
+  {
+   "id": "par_bcn_283",
+   "name": "Sant Martí de Provençals",
+   "lat": 41.41646,
+   "lon": 2.2047556
+  },
+  {
+   "id": "par_bcn_284",
+   "name": "Besòs",
+   "lat": 41.4201024,
+   "lon": 2.2096149
+  },
+  {
+   "id": "par_bcn_285",
+   "name": "Alfons el Magnànim",
+   "lat": 41.4171697,
+   "lon": 2.2135446
+  },
+  {
+   "id": "par_bcn_286",
+   "name": "Parc del Besòs",
+   "lat": 41.4194058,
+   "lon": 2.2176683
+  },
+  {
+   "id": "par_bcn_287",
+   "name": "La Catalana",
+   "lat": 41.4226283,
+   "lon": 2.2219791
+  },
+  {
+   "id": "par_bcn_288",
+   "name": "Sant Joan Baptista",
+   "lat": 41.4274396,
+   "lon": 2.2254392
+  },
+  {
+   "id": "par_bcn_289",
+   "name": "Encants de Sant Adrià",
+   "lat": 41.4305288,
+   "lon": 2.2227523
+  },
+  {
+   "id": "par_bcn_290",
+   "name": "Sant Roc",
+   "lat": 41.4349292,
+   "lon": 2.2276166
+  },
+  {
+   "id": "par_bcn_291",
+   "name": "Gorg",
+   "lat": 41.4399454,
+   "lon": 2.2332535
+  },
+  {
+   "id": "par_bcn_300",
+   "name": "Estació de Sant Adrià",
+   "lat": 41.4239698,
+   "lon": 2.2305117
+  },
+  {
+   "id": "par_bcn_299",
+   "name": "Port Fòrum",
+   "lat": 41.4188838,
+   "lon": 2.2261494
+  },
+  {
+   "id": "par_bcn_298",
+   "name": "La Mina",
+   "lat": 41.418424,
+   "lon": 2.2210723
+  },
+  {
+   "id": "par_bcn_297",
+   "name": "Parc del Besòs",
+   "lat": 41.419444,
+   "lon": 2.2176113
+  },
+  {
+   "id": "par_bcn_296",
+   "name": "Alfons el Magnànim",
+   "lat": 41.4171932,
+   "lon": 2.2135869
+  },
+  {
+   "id": "par_bcn_295",
+   "name": "Besòs",
+   "lat": 41.4201141,
+   "lon": 2.2095826
+  },
+  {
+   "id": "par_bcn_294",
+   "name": "Sant Martí de Provençals",
+   "lat": 41.416499,
+   "lon": 2.2047358
+  },
+  {
+   "id": "par_bcn_293",
+   "name": "Espronceda",
+   "lat": 41.4113792,
+   "lon": 2.1979225
+  },
+  {
+   "id": "par_bcn_292",
+   "name": "Can Jaumandreu",
+   "lat": 41.4081175,
+   "lon": 2.1935727
+  },
+  {
+   "id": "par_bcn_301",
+   "name": "Glòries",
+   "lat": 41.4025864,
+   "lon": 2.1872825
+  },
+  {
+   "id": "par_bcn_302",
+   "name": "Auditori Teatre Nacional",
+   "lat": 41.3975452,
+   "lon": 2.1868584
+  },
+  {
+   "id": "par_bcn_303",
+   "name": "Marina",
+   "lat": 41.3940648,
+   "lon": 2.186896
+  },
+  {
+   "id": "par_bcn_304",
+   "name": "Wellington UPF",
+   "lat": 41.3901383,
+   "lon": 2.1885558
+  },
+  {
+   "id": "par_bcn_305",
+   "name": "Ciutadella Vila Olímpica",
+   "lat": 41.3876173,
+   "lon": 2.1918882
+  }
+ ],
+ "lines": [
+  {
+   "id": "L1",
+   "stops": [
+    "par_bcn_1",
+    "par_bcn_2",
+    "par_bcn_3",
+    "par_bcn_4",
+    "par_bcn_5",
+    "par_bcn_6",
+    "par_bcn_7",
+    "par_bcn_8",
+    "par_bcn_9",
+    "par_bcn_10",
+    "par_bcn_11",
+    "par_bcn_12",
+    "par_bcn_13",
+    "par_bcn_14",
+    "par_bcn_15",
+    "par_bcn_16",
+    "par_bcn_17",
+    "par_bcn_18",
+    "par_bcn_19",
+    "par_bcn_20",
+    "par_bcn_21",
+    "par_bcn_22",
+    "par_bcn_23",
+    "par_bcn_24",
+    "par_bcn_25",
+    "par_bcn_26",
+    "par_bcn_27",
+    "par_bcn_28",
+    "par_bcn_29",
+    "par_bcn_30"
+   ]
+  },
+  {
+   "id": "L2",
+   "stops": [
+    "par_bcn_31",
+    "par_bcn_32",
+    "par_bcn_33",
+    "par_bcn_34",
+    "par_bcn_35",
+    "par_bcn_36",
+    "par_bcn_37",
+    "par_bcn_38",
+    "par_bcn_39",
+    "par_bcn_40",
+    "par_bcn_41",
+    "par_bcn_42",
+    "par_bcn_43",
+    "par_bcn_44",
+    "par_bcn_45",
+    "par_bcn_46",
+    "par_bcn_47",
+    "par_bcn_48"
+   ]
+  },
+  {
+   "id": "L3",
+   "stops": [
+    "par_bcn_49",
+    "par_bcn_50",
+    "par_bcn_51",
+    "par_bcn_52",
+    "par_bcn_53",
+    "par_bcn_54",
+    "par_bcn_55",
+    "par_bcn_56",
+    "par_bcn_57",
+    "par_bcn_58",
+    "par_bcn_59",
+    "par_bcn_60",
+    "par_bcn_61",
+    "par_bcn_62",
+    "par_bcn_63",
+    "par_bcn_64",
+    "par_bcn_65",
+    "par_bcn_66",
+    "par_bcn_67",
+    "par_bcn_68",
+    "par_bcn_69",
+    "par_bcn_70",
+    "par_bcn_71",
+    "par_bcn_72",
+    "par_bcn_73",
+    "par_bcn_74"
+   ]
+  },
+  {
+   "id": "L4",
+   "stops": [
+    "par_bcn_75",
+    "par_bcn_76",
+    "par_bcn_77",
+    "par_bcn_78",
+    "par_bcn_79",
+    "par_bcn_80",
+    "par_bcn_81",
+    "par_bcn_82",
+    "par_bcn_83",
+    "par_bcn_84",
+    "par_bcn_85",
+    "par_bcn_86",
+    "par_bcn_87",
+    "par_bcn_88",
+    "par_bcn_89",
+    "par_bcn_90",
+    "par_bcn_91",
+    "par_bcn_92",
+    "par_bcn_93",
+    "par_bcn_94",
+    "par_bcn_95",
+    "par_bcn_96"
+   ]
+  },
+  {
+   "id": "L5",
+   "stops": [
+    "par_bcn_97",
+    "par_bcn_98",
+    "par_bcn_99",
+    "par_bcn_100",
+    "par_bcn_101",
+    "par_bcn_102",
+    "par_bcn_103",
+    "par_bcn_104",
+    "par_bcn_105",
+    "par_bcn_106",
+    "par_bcn_107",
+    "par_bcn_108",
+    "par_bcn_109",
+    "par_bcn_110",
+    "par_bcn_111",
+    "par_bcn_112",
+    "par_bcn_113",
+    "par_bcn_114",
+    "par_bcn_115",
+    "par_bcn_116",
+    "par_bcn_117",
+    "par_bcn_118",
+    "par_bcn_119",
+    "par_bcn_120",
+    "par_bcn_121",
+    "par_bcn_122",
+    "par_bcn_123"
+   ]
+  },
+  {
+   "id": "L6",
+   "stops": [
+    "par_bcn_124",
+    "par_bcn_125",
+    "par_bcn_126",
+    "par_bcn_127",
+    "par_bcn_128",
+    "par_bcn_129",
+    "par_bcn_130",
+    "par_bcn_131"
+   ]
+  },
+  {
+   "id": "L7",
+   "stops": [
+    "par_bcn_132",
+    "par_bcn_133",
+    "par_bcn_134",
+    "par_bcn_135",
+    "par_bcn_136",
+    "par_bcn_137",
+    "par_bcn_138"
+   ]
+  },
+  {
+   "id": "L8",
+   "stops": [
+    "par_bcn_139",
+    "par_bcn_140",
+    "par_bcn_141",
+    "par_bcn_142",
+    "par_bcn_143",
+    "par_bcn_144",
+    "par_bcn_145",
+    "par_bcn_146",
+    "par_bcn_147",
+    "par_bcn_148",
+    "par_bcn_149"
+   ]
+  },
+  {
+   "id": "L9N",
+   "stops": [
+    "par_bcn_150",
+    "par_bcn_151",
+    "par_bcn_152",
+    "par_bcn_153",
+    "par_bcn_154",
+    "par_bcn_155",
+    "par_bcn_156",
+    "par_bcn_157",
+    "par_bcn_158"
+   ]
+  },
+  {
+   "id": "L9S",
+   "stops": [
+    "par_bcn_159",
+    "par_bcn_160",
+    "par_bcn_161",
+    "par_bcn_162",
+    "par_bcn_163",
+    "par_bcn_164",
+    "par_bcn_165",
+    "par_bcn_166",
+    "par_bcn_167",
+    "par_bcn_168",
+    "par_bcn_169",
+    "par_bcn_170",
+    "par_bcn_171",
+    "par_bcn_172",
+    "par_bcn_173"
+   ]
+  },
+  {
+   "id": "L10N",
+   "stops": [
+    "par_bcn_174",
+    "par_bcn_175",
+    "par_bcn_176",
+    "par_bcn_177",
+    "par_bcn_178",
+    "par_bcn_179"
+   ]
+  },
+  {
+   "id": "L10S",
+   "stops": [
+    "par_bcn_180",
+    "par_bcn_181",
+    "par_bcn_182",
+    "par_bcn_183",
+    "par_bcn_184",
+    "par_bcn_185",
+    "par_bcn_186",
+    "par_bcn_187",
+    "par_bcn_188",
+    "par_bcn_189",
+    "par_bcn_190"
+   ]
+  },
+  {
+   "id": "L11",
+   "stops": [
+    "par_bcn_191",
+    "par_bcn_192",
+    "par_bcn_193",
+    "par_bcn_194",
+    "par_bcn_195"
+   ]
+  },
+  {
+   "id": "L12",
+   "stops": [
+    "par_bcn_196",
+    "par_bcn_197"
+   ]
+  },
+  {
+   "id": "T1",
+   "stops": [
+    "par_bcn_198",
+    "par_bcn_199",
+    "par_bcn_200",
+    "par_bcn_201",
+    "par_bcn_202",
+    "par_bcn_203",
+    "par_bcn_204",
+    "par_bcn_205",
+    "par_bcn_206",
+    "par_bcn_207",
+    "par_bcn_208",
+    "par_bcn_209",
+    "par_bcn_210",
+    "par_bcn_211",
+    "par_bcn_212",
+    "par_bcn_213",
+    "par_bcn_214",
+    "par_bcn_215",
+    "par_bcn_216",
+    "par_bcn_217",
+    "par_bcn_218"
+   ]
+  },
+  {
+   "id": "T2",
+   "stops": [
+    "par_bcn_219",
+    "par_bcn_220",
+    "par_bcn_221",
+    "par_bcn_222",
+    "par_bcn_223",
+    "par_bcn_224",
+    "par_bcn_225",
+    "par_bcn_226",
+    "par_bcn_227",
+    "par_bcn_228",
+    "par_bcn_229",
+    "par_bcn_230",
+    "par_bcn_231",
+    "par_bcn_232",
+    "par_bcn_233",
+    "par_bcn_234",
+    "par_bcn_235",
+    "par_bcn_236",
+    "par_bcn_237",
+    "par_bcn_238",
+    "par_bcn_239",
+    "par_bcn_240",
+    "par_bcn_241",
+    "par_bcn_242"
+   ]
+  },
+  {
+   "id": "T3",
+   "stops": [
+    "par_bcn_243",
+    "par_bcn_244",
+    "par_bcn_245",
+    "par_bcn_246",
+    "par_bcn_247",
+    "par_bcn_248",
+    "par_bcn_249",
+    "par_bcn_250",
+    "par_bcn_251",
+    "par_bcn_252",
+    "par_bcn_253",
+    "par_bcn_254",
+    "par_bcn_255",
+    "par_bcn_256",
+    "par_bcn_257",
+    "par_bcn_258",
+    "par_bcn_259",
+    "par_bcn_260",
+    "par_bcn_261",
+    "par_bcn_262"
+   ]
+  },
+  {
+   "id": "T4",
+   "stops": [
+    "par_bcn_263",
+    "par_bcn_264",
+    "par_bcn_265",
+    "par_bcn_266",
+    "par_bcn_267",
+    "par_bcn_268",
+    "par_bcn_269",
+    "par_bcn_270",
+    "par_bcn_271",
+    "par_bcn_272",
+    "par_bcn_273",
+    "par_bcn_274",
+    "par_bcn_275"
+   ]
+  },
+  {
+   "id": "T5",
+   "stops": [
+    "par_bcn_276",
+    "par_bcn_277",
+    "par_bcn_278",
+    "par_bcn_279",
+    "par_bcn_280",
+    "par_bcn_281",
+    "par_bcn_282",
+    "par_bcn_283",
+    "par_bcn_284",
+    "par_bcn_285",
+    "par_bcn_286",
+    "par_bcn_287",
+    "par_bcn_288",
+    "par_bcn_289",
+    "par_bcn_290",
+    "par_bcn_291"
+   ]
+  },
+  {
+   "id": "T6",
+   "stops": [
+    "par_bcn_300",
+    "par_bcn_299",
+    "par_bcn_298",
+    "par_bcn_297",
+    "par_bcn_296",
+    "par_bcn_295",
+    "par_bcn_294",
+    "par_bcn_293",
+    "par_bcn_292",
+    "par_bcn_301",
+    "par_bcn_302",
+    "par_bcn_303",
+    "par_bcn_304",
+    "par_bcn_305"
+   ]
+  }
+ ],
+ "interchanges": [
+  {
+   "id": "par_bcn_int_1",
+   "name": "Alfons el Magnànim",
+   "stations": [
+    "par_bcn_285",
+    "par_bcn_296"
+   ]
+  },
+  {
+   "id": "par_bcn_int_2",
+   "name": "Avinguda de Xile",
+   "stations": [
+    "par_bcn_205",
+    "par_bcn_226",
+    "par_bcn_250"
+   ]
+  },
+  {
+   "id": "par_bcn_int_3",
+   "name": "Besòs",
+   "stations": [
+    "par_bcn_95",
+    "par_bcn_284",
+    "par_bcn_295"
+   ]
+  },
+  {
+   "id": "par_bcn_int_4",
+   "name": "Bon Pastor",
+   "stations": [
+    "par_bcn_156",
+    "par_bcn_176"
+   ]
+  },
+  {
+   "id": "par_bcn_int_5",
+   "name": "Bon Viatge",
+   "stations": [
+    "par_bcn_218",
+    "par_bcn_239"
+   ]
+  },
+  {
+   "id": "par_bcn_int_6",
+   "name": "Ca n'Oliveres",
+   "stations": [
+    "par_bcn_208",
+    "par_bcn_229",
+    "par_bcn_253"
+   ]
+  },
+  {
+   "id": "par_bcn_int_7",
+   "name": "Can Clota",
+   "stations": [
+    "par_bcn_209",
+    "par_bcn_230",
+    "par_bcn_254"
+   ]
+  },
+  {
+   "id": "par_bcn_int_8",
+   "name": "Can Jaumandreu",
+   "stations": [
+    "par_bcn_281",
+    "par_bcn_292"
+   ]
+  },
+  {
+   "id": "par_bcn_int_9",
+   "name": "Can Rigal",
+   "stations": [
+    "par_bcn_207",
+    "par_bcn_228",
+    "par_bcn_252"
+   ]
+  },
+  {
+   "id": "par_bcn_int_10",
+   "name": "Can Tries - Gornal",
+   "stations": [
+    "par_bcn_162",
+    "par_bcn_182"
+   ]
+  },
+  {
+   "id": "par_bcn_int_11",
+   "name": "Catalunya",
+   "stations": [
+    "par_bcn_16",
+    "par_bcn_61",
+    "par_bcn_131",
+    "par_bcn_138"
+   ]
+  },
+  {
+   "id": "par_bcn_int_12",
+   "name": "Ciutadella Vila Olímpica",
+   "stations": [
+    "par_bcn_88",
+    "par_bcn_276",
+    "par_bcn_305"
+   ]
+  },
+  {
+   "id": "par_bcn_int_13",
+   "name": "Clot",
+   "stations": [
+    "par_bcn_21",
+    "par_bcn_39"
+   ]
+  },
+  {
+   "id": "par_bcn_int_14",
+   "name": "Collblanc",
+   "stations": [
+    "par_bcn_104",
+    "par_bcn_160",
+    "par_bcn_180"
+   ]
+  },
+  {
+   "id": "par_bcn_int_15",
+   "name": "Cornellà Centre",
+   "stations": [
+    "par_bcn_97",
+    "par_bcn_215",
+    "par_bcn_236"
+   ]
+  },
+  {
+   "id": "par_bcn_int_17",
+   "name": "El Pedró",
+   "stations": [
+    "par_bcn_213",
+    "par_bcn_234"
+   ]
+  },
+  {
+   "id": "par_bcn_int_18",
+   "name": "Ernest Lluch",
+   "stations": [
+    "par_bcn_103",
+    "par_bcn_206",
+    "par_bcn_227",
+    "par_bcn_251"
+   ]
+  },
+  {
+   "id": "par_bcn_int_19",
+   "name": "Espanya",
+   "stations": [
+    "par_bcn_12",
+    "par_bcn_56",
+    "par_bcn_149"
+   ]
+  },
+  {
+   "id": "par_bcn_int_20",
+   "name": "Espronceda",
+   "stations": [
+    "par_bcn_282",
+    "par_bcn_293"
+   ]
+  },
+  {
+   "id": "par_bcn_int_21",
+   "name": "Estació de Sant Adrià",
+   "stations": [
+    "par_bcn_275",
+    "par_bcn_300"
+   ]
+  },
+  {
+   "id": "par_bcn_int_22",
+   "name": "Europa Fira",
+   "stations": [
+    "par_bcn_146",
+    "par_bcn_163"
+   ]
+  },
+  {
+   "id": "par_bcn_int_23",
+   "name": "Fondo",
+   "stations": [
+    "par_bcn_30",
+    "par_bcn_153"
+   ]
+  },
+  {
+   "id": "par_bcn_int_24",
+   "name": "Fontsanta Fatjó",
+   "stations": [
+    "par_bcn_217",
+    "par_bcn_238"
+   ]
+  },
+  {
+   "id": "par_bcn_int_25",
+   "name": "Francesc Macià",
+   "stations": [
+    "par_bcn_198",
+    "par_bcn_219",
+    "par_bcn_243"
+   ]
+  },
+  {
+   "id": "par_bcn_int_26",
+   "name": "Glòries",
+   "stations": [
+    "par_bcn_20",
+    "par_bcn_266",
+    "par_bcn_280",
+    "par_bcn_301"
+   ]
+  },
+  {
+   "id": "par_bcn_int_27",
+   "name": "Gorg",
+   "stations": [
+    "par_bcn_46",
+    "par_bcn_179",
+    "par_bcn_291"
+   ]
+  },
+  {
+   "id": "par_bcn_int_28",
+   "name": "Gràcia",
+   "stations": [
+    "par_bcn_129",
+    "par_bcn_136"
+   ]
+  },
+  {
+   "id": "par_bcn_int_29",
+   "name": "Ignasi Iglésias",
+   "stations": [
+    "par_bcn_214",
+    "par_bcn_235"
+   ]
+  },
+  {
+   "id": "par_bcn_int_30",
+   "name": "L'Illa",
+   "stations": [
+    "par_bcn_199",
+    "par_bcn_220",
+    "par_bcn_244"
+   ]
+  },
+  {
+   "id": "par_bcn_int_31",
+   "name": "La Pau",
+   "stations": [
+    "par_bcn_42",
+    "par_bcn_96"
+   ]
+  },
+  {
+   "id": "par_bcn_int_32",
+   "name": "La Sagrera",
+   "stations": [
+    "par_bcn_23",
+    "par_bcn_115",
+    "par_bcn_158",
+    "par_bcn_174"
+   ]
+  },
+  {
+   "id": "par_bcn_int_33",
+   "name": "La Sardana",
+   "stations": [
+    "par_bcn_211",
+    "par_bcn_232",
+    "par_bcn_256"
+   ]
+  },
+  {
+   "id": "par_bcn_int_34",
+   "name": "Les Aigües",
+   "stations": [
+    "par_bcn_216",
+    "par_bcn_237"
+   ]
+  },
+  {
+   "id": "par_bcn_int_35",
+   "name": "Maragall",
+   "stations": [
+    "par_bcn_78",
+    "par_bcn_117"
+   ]
+  },
+  {
+   "id": "par_bcn_int_36",
+   "name": "Maria Cristina",
+   "stations": [
+    "par_bcn_51",
+    "par_bcn_201",
+    "par_bcn_222",
+    "par_bcn_246"
+   ]
+  },
+  {
+   "id": "par_bcn_int_37",
+   "name": "Marina",
+   "stations": [
+    "par_bcn_19",
+    "par_bcn_278",
+    "par_bcn_303"
+   ]
+  },
+  {
+   "id": "par_bcn_int_38",
+   "name": "Montesa",
+   "stations": [
+    "par_bcn_212",
+    "par_bcn_233",
+    "par_bcn_257"
+   ]
+  },
+  {
+   "id": "par_bcn_int_40",
+   "name": "Numància",
+   "stations": [
+    "par_bcn_200",
+    "par_bcn_221",
+    "par_bcn_245"
+   ]
+  },
+  {
+   "id": "par_bcn_int_41",
+   "name": "Onze de Setembre",
+   "stations": [
+    "par_bcn_157",
+    "par_bcn_175"
+   ]
+  },
+  {
+   "id": "par_bcn_int_42",
+   "name": "Palau Reial",
+   "stations": [
+    "par_bcn_50",
+    "par_bcn_203",
+    "par_bcn_224",
+    "par_bcn_248"
+   ]
+  },
+  {
+   "id": "par_bcn_int_43",
+   "name": "Paral·lel",
+   "stations": [
+    "par_bcn_31",
+    "par_bcn_58"
+   ]
+  },
+  {
+   "id": "par_bcn_int_44",
+   "name": "Parc del Besòs",
+   "stations": [
+    "par_bcn_286",
+    "par_bcn_297"
+   ]
+  },
+  {
+   "id": "par_bcn_int_45",
+   "name": "Passeig de Gràcia",
+   "stations": [
+    "par_bcn_34",
+    "par_bcn_84"
+   ]
+  },
+  {
+   "id": "par_bcn_int_46",
+   "name": "Pius XII",
+   "stations": [
+    "par_bcn_202",
+    "par_bcn_223",
+    "par_bcn_247"
+   ]
+  },
+  {
+   "id": "par_bcn_int_47",
+   "name": "Plaça de Sants",
+   "stations": [
+    "par_bcn_10",
+    "par_bcn_106"
+   ]
+  },
+  {
+   "id": "par_bcn_int_48",
+   "name": "Pont d'Esplugues",
+   "stations": [
+    "par_bcn_210",
+    "par_bcn_231",
+    "par_bcn_255"
+   ]
+  },
+  {
+   "id": "par_bcn_int_49",
+   "name": "Port Fòrum",
+   "stations": [
+    "par_bcn_274",
+    "par_bcn_299"
+   ]
+  },
+  {
+   "id": "par_bcn_int_50",
+   "name": "Provença",
+   "stations": [
+    "par_bcn_130",
+    "par_bcn_137"
+   ]
+  },
+  {
+   "id": "par_bcn_int_51",
+   "name": "Sagrada Família",
+   "stations": [
+    "par_bcn_37",
+    "par_bcn_112"
+   ]
+  },
+  {
+   "id": "par_bcn_int_52",
+   "name": "Sant Martí de Provençals",
+   "stations": [
+    "par_bcn_283",
+    "par_bcn_294"
+   ]
+  },
+  {
+   "id": "par_bcn_int_53",
+   "name": "Sant Roc",
+   "stations": [
+    "par_bcn_45",
+    "par_bcn_290"
+   ]
+  },
+  {
+   "id": "par_bcn_int_54",
+   "name": "Sants Estació",
+   "stations": [
+    "par_bcn_54",
+    "par_bcn_107"
+   ]
+  },
+  {
+   "id": "par_bcn_int_55",
+   "name": "Sarrià",
+   "stations": [
+    "par_bcn_124",
+    "par_bcn_197"
+   ]
+  },
+  {
+   "id": "par_bcn_int_57",
+   "name": "Torrassa",
+   "stations": [
+    "par_bcn_7",
+    "par_bcn_161",
+    "par_bcn_181"
+   ]
+  },
+  {
+   "id": "par_bcn_int_58",
+   "name": "Trinitat Nova",
+   "stations": [
+    "par_bcn_74",
+    "par_bcn_75",
+    "par_bcn_195"
+   ]
+  },
+  {
+   "id": "par_bcn_int_59",
+   "name": "Universitat",
+   "stations": [
+    "par_bcn_15",
+    "par_bcn_33"
+   ]
+  },
+  {
+   "id": "par_bcn_int_60",
+   "name": "Urquinaona",
+   "stations": [
+    "par_bcn_17",
+    "par_bcn_85"
+   ]
+  },
+  {
+   "id": "par_bcn_int_61",
+   "name": "Vall d'Hebron",
+   "stations": [
+    "par_bcn_68",
+    "par_bcn_123"
+   ]
+  },
+  {
+   "id": "par_bcn_int_62",
+   "name": "Verdaguer",
+   "stations": [
+    "par_bcn_82",
+    "par_bcn_111"
+   ]
+  },
+  {
+   "id": "par_bcn_int_64",
+   "name": "Zona Universitària",
+   "stations": [
+    "par_bcn_49",
+    "par_bcn_159",
+    "par_bcn_204",
+    "par_bcn_225",
+    "par_bcn_249"
+   ]
+  },
+  {
+   "id": "par_bcn_int_65",
+   "name": "Avinguda Carrilet",
+   "stations": [
+    "par_bcn_3",
+    "par_bcn_143"
+   ]
+  },
+  {
+   "id": "par_bcn_int_70",
+   "name": "Wellington UPF",
+   "stations": [
+    "par_bcn_277",
+    "par_bcn_304"
+   ]
+  },
+  {
+   "id": "par_bcn_int_71",
+   "name": "Auditori Teatre Nacional",
+   "stations": [
+    "par_bcn_279",
+    "par_bcn_302"
+   ]
+  }
+ ],
+ "transfers": [
+  [
+   "par_bcn_62",
+   "par_bcn_int_45"
+  ],
+  [
+   "par_bcn_265",
+   "par_bcn_36"
+  ],
+  [
+   "par_bcn_110",
+   "par_bcn_63"
+  ],
+  [
+   "par_bcn_63",
+   "par_bcn_int_50"
+  ],
+  [
+   "par_bcn_263",
+   "par_bcn_int_62"
+  ],
+  [
+   "par_bcn_270",
+   "par_bcn_92"
+  ],
+  [
+   "par_bcn_271",
+   "par_bcn_93"
+  ],
+  [
+   "par_bcn_110",
+   "par_bcn_int_50"
+  ],
+  [
+   "par_bcn_128",
+   "par_bcn_135"
+  ],
+  [
+   "par_bcn_147",
+   "par_bcn_184"
+  ],
+  [
+   "par_bcn_242",
+   "par_bcn_258"
+  ]
+ ]
+}
