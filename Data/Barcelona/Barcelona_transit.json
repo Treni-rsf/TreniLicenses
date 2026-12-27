@@ -12,7 +12,7 @@
   },
   {
    "id": "par_bcn_2",
-   "name": "Bellvitge Rambla Marina",
+   "name": "Bellvitge",
    "lat": 41.3509717,
    "lon": 2.110954
   },
@@ -126,7 +126,7 @@
   },
   {
    "id": "par_bcn_21",
-   "name": "El Clot",
+   "name": "Clot",
    "lat": 41.4101828,
    "lon": 2.1869549
   },
@@ -234,7 +234,7 @@
   },
   {
    "id": "par_bcn_39",
-   "name": "El Clot",
+   "name": "Clot",
    "lat": 41.4102552,
    "lon": 2.1867249
   },
@@ -696,7 +696,7 @@
   },
   {
    "id": "par_bcn_116",
-   "name": "Congrés Indians",
+   "name": "Congrés",
    "lat": 41.4234346,
    "lon": 2.1812799
   },
@@ -2349,7 +2349,7 @@
   },
   {
    "id": "par_bcn_int_13",
-   "name": "El Clot",
+   "name": "Clot",
    "stations": [
     "par_bcn_21",
     "par_bcn_39"
